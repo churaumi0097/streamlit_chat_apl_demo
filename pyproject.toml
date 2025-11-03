@@ -1,0 +1,16 @@
+[project]
+name = "first-apl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "google-generativeai>=0.8.5",
+    "matplotlib>=3.9.4",
+    "streamlit>=1.50.0",
+    "streamlit-authenticator>=0.4.2",
+    "streamlit-card>=1.0.2",
+    "streamlit-chat>=0.1.1",
+    "streamlit-on-hover-tabs>=1.0.1",
+    "streamlit-option-menu>=0.4.0",
+]
